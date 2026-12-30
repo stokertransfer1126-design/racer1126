@@ -1,0 +1,6 @@
+{
+  "name": "Apex Burnout Kart — Motor Híbrido C#",
+  "description": "Motor de carreras híbrido Mario Kart + Burnout escrito en C# con simulador 3D jugable en tiempo real: derrapes mini-turbo, ítems de combate, nitro de riesgo y derribos takedown.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
